@@ -6,9 +6,6 @@ Until now, documentation was only available on GitHub, but we have created a ded
 
 https://kawax.biz/
 
-## Support Discussions
-Support is provided through sponsor-only [Discussions](https://github.com/orgs/invokable/discussions).  
-
 ## Package Versioning and Support Policy
 
 ### Semantic Versioning (SemVer)
@@ -21,7 +18,7 @@ All packages under the Invokable organization follow [Semantic Versioning](https
 
 ### PHP and Laravel Version Support
 
-Invokable packages align their PHP version support with Laravel's official support schedule. You can find the current Laravel version support status at [Laravel Releases](https://laravel.com/docs/releases).
+Invokable packages align their PHP version support with Laravel's official support schedule. You can find the current Laravel version support status at [Laravel Releases](https://laravel.com/framework/docs/releases).
 
 - Laravel follows PHP's [official support schedule](https://www.php.net/supported-versions.php)
 - Only actively supported PHP versions are maintained in the latest Laravel version
